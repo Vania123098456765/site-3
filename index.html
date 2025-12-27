@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="uft-8" />
+        <meta name="description" content="страница регистрации" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Регистрация</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="background">
+        <header class="header">
+            <h1>Регистрация</h1>
+        </header>
+        <main>
+            <div class="box-registred">
+                <form accept="" method="post">
+                    <fieldset align="center">
+                        <legend>Пол</legend>
+                        <label>
+                            <input type="radio" name="pol" />
+                            Мужской
+                        </label>
+                        <label>
+                            <input type="radio" name="pol" />
+                            женский
+                        </label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Страна</legend>
+                        <select name="country">
+                            <option>Россия</option>
+                            <option>США</option>
+                            <option>Великобритания</option>
+                            <option>Китай</option>
+                            <option>Япония</option>
+                        </select>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Данные пользователя</legend>
+                        <label>
+                            Почта
+                            <input
+                                type="email"
+                                name="email"
+                                placeholder="Введите почту"
+                            /> </label
+                        ><br />
+                        <label>
+                            Пароль
+                            <input
+                                name="password"
+                                type="password"
+                                placeholder="Введите пароль"
+                            /> </label
+                        ><br />
+                        <label>
+                            Телефон
+                            <input
+                                name="tel"
+                                type="tel"
+                                placeholder="Введите телефон"
+                            />
+                        </label>
+                    </fieldset>
+                    <label>
+                        Я примимаю <a href="">политику конфидеральности</a>
+                        <input type="checkbox" name="Usloviua" /> </label
+                    ><br />
+
+                    <p>
+                        <button>
+                            <a href="index_one.html">Зарегистрироваться!</a>
+                        </button>
+                    </p>
+                </form>
+            </div>
+        </main>
+        <footer></footer>
+    </body>
+</html>

@@ -1,0 +1,34 @@
+.background {
+    margin: 0;
+    padding: 0;
+    background-image: url(https://scientificrussia.ru/images/y/335y-large.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.header {
+    font-size: 40px;
+    color: brown;
+    text-shadow: 5px 5px 1px black;
+    text-align: center;
+}
+
+.box-registred {
+    width: 500px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+    margin: 0 auto;
+    background-color: white;
+}
+fieldset {
+    width: 100%;
+}
+button {
+    font-size: 28px;
+    background-color: green;
+}
